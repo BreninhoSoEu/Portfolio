@@ -1,0 +1,14 @@
+.navegacao{
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 3rem;
+}
+
+@media (max-width: 768px) {
+    .navegacao{
+        height: 72px;
+    }
+}
+
